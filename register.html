@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <!-- This is Headline -->
+    <h1 style="font-size:300%; text-align:center;">Register Tanachote Theater</h1>
+    <h1 style="font-size:150%; text-align:center;">Register for membership  (* Required fields)</h1>
+    <!-- This is Headline -->
+
+    <!-- This is Information -->
+    <fieldset>
+        <form>
+        <p style="text-align: center;">
+            <!-- This is username -->
+            <lebel for="user_name">Username:</lebel><br>
+            <input type="text" id="user_name" name="user_name" required minlength="4" maxlength="20" 
+            pattern="a-zA-Z0-9" title="Pleas input character 4-10_a-z,A-Z,0-9 only!!"><br><br>
+            <!-- This is username -->
+
+            <!-- This is phone -->
+            <lebel for="phone">Phone Number:</lebel><br>
+            <input type="text" id="phone" name="phone" required="10" placeholder="0123456789" maxlength="10"><br><br>
+            <!-- This is phone -->
+
+            <!-- This is password -->
+            <lebel for="password1">Password:</lebel><br>
+            <input type="password" id="password1" name="password1" required="8">
+            <p style="text-align: center;">
+                Password requirements
+                <p style="text-align:center;"
+                    ><pre style="text-align:center;">Uppercase letter<br>Lowercase letter<br>Numeric character<br>At least 8 characters
+                    </pre></p>
+            </p>
+            <!-- This is password -->
+
+            <!-- This is name -->
+             <p style="text-align:center;">
+             <label for="mr_mss">Name Title</label>
+            <select name="drown" id="mr_mss">
+                <option value="mr">Mr.</option>
+                <option value="ms">Ms.</option>
+                <option value="mrs">Mrs.</option>
+            </select><br>
+            </p>
+            <p style="text-align:center;">
+            <lebel for="fname">First name:</lebel><br>
+            <input type="text" id="fname" name="fname"><br>
+            <lebel for="mname">Middle name:</lebel><br>
+            <input type="text" id="mname" name="mname" 
+            title="If you're have middle name.Don't touch this!!"> <br>
+            <lebel for="sname">Surname:</lebel><br>
+            <input type="text" id="sname" name="sname" 
+            title="If you're have surname.Don't touch this!!"><br><br>
+            </p>
+            <!-- This is name -->
+
+            <!-- This is birth -->
+             <p style="text-align:center;">
+             <label for="birth">Birthday:</label><br>
+             <input type="date" id="birth" name="birth" min="1939-01-01" max="2026-12-09"><br><br></p>
+             <!-- This is birth -->
+
+             <!-- This is cririzen id -->
+              <p style="text-align:center;">
+            <lebel for="critid">Citizen ID.:</lebel><br>
+            <input type="text" id="critid" name="critid" required="13" 
+            placeholder="1700000000000" maxlength="13"><br><br></p>
+            <!-- This is cririzen id -->
+
+            <!-- This is email -->
+             <p style="text-align:center;">
+            <lebel for="email">Email:</lebel><br>
+            <input type="text" id="email" name="email" placeholder="abc@mail.com"  
+            ><br><br></p>
+
+            <p style="text-align:center;">
+            <label for="theater">Theater:</label><br>
+            <select name="theater" id="theater">
+                <option value="ex1">ex1</option>
+                <option value="ex2">ex2</option>
+                <option value="ex3">ex3</option>
+            </select><br></p>
+
+        
+        <!-- This is Information -->
+    </p>
+    </form>
+    </fieldset>
+    <p style="text-align:center;">
+        <button>Register</button>
+    </p>
+</head>
+<body>
+    
+</body>
+</html>
